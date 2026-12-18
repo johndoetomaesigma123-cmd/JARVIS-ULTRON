@@ -1,0 +1,8 @@
+{
+  "name": "JARVIS",
+  "user_name": "",
+  "ollama_url": "http://127.0.0.1:11434",
+  "model": "llama3.2:3b",
+  "search_url": "https://duckduckgo.com/?q=",
+  "open_apps": true
+}

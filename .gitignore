@@ -1,0 +1,8 @@
+# Your own settings (may hold your name)
+config.json
+__pycache__/
+*.pyc
+.venv/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JARVIS</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<canvas id="core" aria-hidden="true"></canvas>
+
+<header>
+  <h1 id="name">JARVIS</h1>
+  <nav id="modes" aria-label="Mode"></nav>
+  <span id="model" class="pill" title="AI model">connecting…</span>
+</header>
+
+<main>
+  <div id="status" role="status" aria-live="polite"></div>
+  <section id="log" aria-label="Conversation" aria-live="polite"></section>
+</main>
+
+<footer>
+  <form id="ask" autocomplete="off">
+    <button type="button" id="mic" title="Talk (Space when the box is empty)" aria-label="Talk">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+    </button>
+    <input id="text" placeholder="Ask anything, or say “open YouTube”" aria-label="Message">
+    <button type="submit" id="send" aria-label="Send">Send</button>
+  </form>
+  <div id="toggles">
+    <label><input type="checkbox" id="speak" checked> Voice</label>
+    <label title="Keeps listening and answers when you say the name"><input type="checkbox" id="handsfree"> “Hey JARVIS”</label>
+  </div>
+</footer>
+
+<div id="boot" hidden><span>Click anywhere to start</span></div>
+</body>
+</html>
